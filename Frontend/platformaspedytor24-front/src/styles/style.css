@@ -1,0 +1,1552 @@
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Bungee+Tint&family=Funnel+Display:wght@300..800&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.app {
+
+  max-width: 1940px;
+  margin: 0 auto;
+}
+
+.logo {
+  display: flex;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  font-size: 15px;
+  background-color: rgb(102, 102, 214);
+  color: white;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo h1 {
+  font-size: 20px;
+}
+
+@media(max-width: 600px) {
+  .logo h1 {
+    font-size: 15px;
+  }
+}
+
+.menu {
+  background-color: rgb(195, 195, 232);
+  color: black;
+  font-size: 20px;
+  max-width: 1940px;
+  margin: 0 auto;
+}
+
+
+.menu-links {
+  display: flex;
+  width: 100%;
+  /* pełna szerokość ekranu */
+}
+
+.menu-links a {
+  flex: 0 0 20%;
+  /* nie rośnie, nie maleje, dokładnie 20% */
+  text-align: center;
+  padding: 2px 0;
+  text-decoration: none;
+  color: black;
+  background-color: #f2f2f2;
+  /* opcjonalnie: żeby było widać podział */
+  border: 1px solid #ddd;
+  /* pomocniczo do debugowania */
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.menu-links a:hover {
+  font-weight: bold;
+}
+
+@media(max-width: 600px) {
+  .menu-links {
+    flex-direction: column;
+  }
+}
+
+
+.menuicon {
+  display: none;
+
+}
+
+@media(max-width: 600px) {
+
+  .menu {
+    display: none;
+  }
+
+  .menu.active {
+    display: block;
+  }
+
+  .menuicon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+  }
+}
+
+
+
+
+/*slajder*/
+.hero-slider-wrapper {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-slider .slide {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.slide-background {
+  border-radius: 14px;
+  height: 60vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slide-content {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 14px;
+  padding: 30px;
+  color: #fff;
+  max-width: 80%;
+  text-align: center;
+}
+
+.slide-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.slide-content p {
+  font-size: 1.2rem;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+/* 📱 Responsywność */
+@media (max-width: 768px) {
+  .slide-background {
+    height: 50vh;
+  }
+
+  .slide-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .slide-content p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .slide-background {
+    height: 40vh;
+  }
+
+  .slide-content {
+    padding: 20px;
+  }
+
+  .slide-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .slide-content p {
+    font-size: 0.95rem;
+  }
+}
+
+/*koniec slajdera*/
+
+
+.aboutMe {
+  display: flex;
+}
+
+.aboutMeDescription {
+  flex-basis: 50%;
+  padding: 20px;
+}
+
+.aboutMeHeroPhoto {
+  flex-basis: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aboutMeHeroPhoto img {
+  width: 80%;
+  height: auto;
+}
+
+.aboutMeDescription {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+@media (max-width: 600px) {
+  .aboutMe {
+    flex-direction: column;
+  }
+
+  .aboutMeDescription {
+    font-family: 'Funnel Display', 'Verdana', sans-serif;
+  }
+
+  .aboutMeHeroPhoto {}
+
+}
+
+
+.logging {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 5px;
+  flex-wrap: wrap;
+}
+
+.logging button {
+  background-color: black;
+  color: white;
+  border-radius: 7px;
+  padding: 5px;
+  border-color: transparent;
+  margin-left: 5px;
+  cursor: pointer;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  font-size: 15px;
+}
+
+.logging button:hover {
+  color: white;
+  background-color: gray;
+}
+
+.app .privacyPolicy, .app .aboutOurPlatform, .app .contactPage, .app .adminPage {
+  font-family: 'Funnel Display', sans-serif;
+  padding: 10px;
+}
+
+.contactData {
+  font-family: 'Funnel Display', sans-serif;
+  display: flex;
+}
+
+.contactDataInfo {
+
+  flex-basis: 50%;
+}
+
+.contactFormContainer {
+
+  flex-basis: 50%;
+}
+
+.contactFormContainer label, .contactFormContainer input, .contactFormContainer textarea {
+  display: block;
+}
+
+.contactFormContainer input, .contactFormContainer textarea {
+  border: 1px solid black;
+  border-radius: 3px;
+  width: 99%;
+  height: 30px;
+  line-height: 30px;
+  font-size: 15px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.contactFormContainer textarea {
+  height: 100px;
+}
+
+.contactFormContainer button {
+  background-color: black;
+  color: white;
+  border-color: transparent;
+  border-radius: 5px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+@media(max-width: 600px) {
+  .contactData {
+    flex-direction: column;
+  }
+
+  .contactFormContainer input, .contactFormContainer textarea {
+    width: 80%;
+  }
+}
+
+.adminPage label, .adminPage input {
+  display: block;
+}
+
+.adminPage input {
+  border: 1px solid black;
+  border-radius: 3px;
+  height: 30px;
+  line-height: 30px;
+  font-size: 15px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  width: 30%;
+}
+
+.adminPage button, .singleTicket button {
+  background-color: black;
+  color: white;
+  border-color: transparent;
+  border-radius: 5px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+h3.adminInfo1, p.infoAboutChangeData {
+  background-color: rgb(243, 213, 218);
+  border-radius: 3px;
+  border: 1px solid rgb(184, 68, 88);
+  padding: 5px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+h3.adminInfo2 {
+  margin-top: 5px;
+  background-color: rgb(121, 208, 121);
+  border-radius: 3px;
+  border: 1px solid rgb(31, 121, 31);
+  padding: 5px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+input.captcha {
+  width: 10vw;
+}
+
+.adminKokpit {
+  max-width: 1940px;
+  margin: 0 auto;
+  background-color: rgb(0, 0, 13);
+  height: 100vh;
+}
+
+.loginPanelAdminLogOut {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  background-color: rgb(42, 13, 94);
+  padding: 10px;
+}
+
+.loginPanelAdminLogOut button {
+  background-color: rgb(200, 194, 194);
+  border-color: transparent;
+  border-radius: 5px;
+  padding: 10px;
+  color: black;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.loginPanelAdminLogOut button:hover {
+  background-color: grey;
+  font-weight: bold;
+}
+
+.adminOption {
+  background-color: transparent;
+}
+
+.adminOption nav ul {
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+.adminOption nav ul li a {
+  display: block;
+  width: 80%;
+  margin: 0 auto;
+  text-align: center;
+  text-decoration: none;
+  background-color: rgb(42, 13, 94);
+  color: white;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  padding: 5px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.adminOption nav ul li a:hover {
+  background-color: silver;
+  color: black;
+}
+
+.adminOption h1 {
+  color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.singleTicket {
+  background-color: white;
+  border-radius: 5px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  padding: 5px;
+  margin-bottom: 15px;
+}
+
+.BlogAdmin {
+  background-color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+
+.addNewArticle form, .editTaxDatasWrapper form {
+  margin-left: 10px;
+  margin-bottom: 5px;
+}
+
+.addNewArticle form label, .addNewArticle form input, .addNewArticle form textarea, .editTaxDatasWrapper form label, .editTaxDatasWrapper form input, .editTaxDatasWrapper form textarea {
+  display: block;
+}
+
+.addNewArticle form input, .addNewArticle form textarea, .editTaxDatasWrapper form input, .editTaxDatasWrapper form textarea {
+  width: 99%;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.addNewArticle form textarea, .editTaxDatasWrapper form textarea {
+  height: 30vh;
+}
+
+.addNewArticle form input, .editTaxDatasWrapper form input {
+  height: 30px;
+  font-family: 30px;
+}
+
+.addNewArticle form input, .editTaxDatasWrapper form input {
+  border: 2px solid black;
+  border-radius: 5px;
+}
+
+.addNewArticle form textarea, .editTaxDatasWrapper form textarea {
+  border: 2px solid black;
+  border-radius: 5px;
+}
+
+.addNewArticle button {
+  margin-top: 5px;
+  background-color: rgb(200, 194, 194);
+  border-color: transparent;
+  border-radius: 5px;
+  padding: 10px;
+  color: black;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.addNewArticle button:hover {
+  font-weight: bold;
+  background-color: gray;
+  color: black;
+}
+
+.articlesPresentationAtAdmin {
+  background-color: rgb(42, 13, 94);
+}
+
+.articlesPresentationAtAdmin h1 {
+  color: black;
+}
+
+.singleArticleAdmin {
+  background-color: white;
+  color: black;
+  width: 90%;
+  margin: 0 auto 20px auto;
+
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.singleArticleAdmin button {
+  background-color: red;
+  color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-size: 20px;
+  margin: 10px;
+}
+
+.singleArticleAdmin button:hover {
+  background-color: pink;
+}
+
+.singleArticleAdmin img {
+  width: 95%;
+  height: auto;
+}
+
+.app .blogExpert, .app .registration {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.app .blogExpert h1, .app .registration h1 {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.blogExpertContent {
+  display: flex;
+  flex-wrap: wrap;
+  /* Pozwala zawijać elementy na kolejne linie */
+}
+
+.blogExpertContentItem {
+  width: 33.33%;
+  /* Gwarantuje 3 elementy w rzędzie */
+  box-sizing: border-box;
+  /* Zapobiega przekroczeniu szerokości przez padding/border */
+  padding: 10px;
+  /* Opcjonalne odstępy między artykułami */
+}
+
+.blogExpertContentItem img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .blogExpertContentItem {
+    width: 100%;
+  }
+}
+
+.blogExpertContentItem button {
+  background-color: black;
+  color: white;
+  border-radius: 7px;
+  padding: 5px;
+  border-color: transparent;
+  margin-left: 5px;
+  cursor: pointer;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  font-size: 15px;
+}
+
+
+form.setNewAccount, form.editMyProfileData {
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+}
+
+form.setNewAccount div, form.editMyProfileData div {
+  flex-basis: 20%;
+}
+
+@media(max-width: 600px) {
+  form.setNewAccount, form.editMyProfileData {
+    flex-direction: column;
+  }
+}
+
+
+
+form.setNewAccount label, form.setNewAccount input, form.setNewAccount textarea, form.editMyProfileData label, form.editMyProfileData input, form.editMyProfileData textarea {
+  display: block;
+}
+
+form.setNewAccount input, form.setNewAccount textarea, form.editMyProfileData input {
+  border: 1px solid black;
+  border-radius: 3px;
+  width: 99%;
+  height: 30px;
+  line-height: 30px;
+  font-size: 15px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+form.setNewAccount textarea {
+  height: 100px;
+}
+
+form.setNewAccount button, form.editMyProfileData button {
+  background-color: black;
+  color: white;
+  border-color: transparent;
+  border-radius: 5px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+form.setNewAccount button:hover, form.editMyProfileData button:hover {
+  color: white;
+  background-color: gray;
+}
+
+form.setNewAccount input[type="checkbox"], form.editMyProfileData input[type="checkbox"] {
+  display: inline;
+  width: 20px;
+  height: 20px;
+  accent-color: green;
+  vertical-align: middle;
+}
+
+form.editMyProfileData label {
+  color: black;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+form.editMyProfileData {
+  background-color: rgb(102, 102, 214);
+  padding-bottom: 10px;
+}
+
+.clientsAdminWrapper, .ordersAdminWrapper {
+  background-color: black;
+}
+
+.clientsAdminWrapper h1, .ordersAdminWrapper h1 {
+  color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.clientsAdminItem, .ordersAdminItem {
+  background-color: white;
+  color: black;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  margin: 10px;
+}
+
+
+button.buttonToEdit {
+  background-color: rgb(42, 13, 94);
+  color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  padding: 5px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button.buttonToDelete {
+  background-color: red;
+  color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  padding: 5px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+
+.messagesBox {
+  background-color: black;
+}
+
+.messagesBox h1 {
+  color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.clientsAdminWrapper form button, .ordersAdminWrapper form button {
+  background-color: rgb(42, 13, 94);
+  color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  padding: 5px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+
+.salesSitesAdmin {
+  background-color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.salesSitesAdmin h1 {
+  color: black;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+
+
+.salesSitesAdmin form {
+  margin-left: 10px;
+  margin-bottom: 5px;
+}
+
+.salesSitesAdmin form label, .salesSitesAdmin form input, .salesSitesAdmin form textarea {
+  display: block;
+}
+
+.salesSitesAdmin form input, .salesSitesAdmin form textarea {
+  width: 99%;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.salesSitesAdmin form textarea {
+  height: 30vh;
+}
+
+.salesSitesAdmin form input {
+  height: 30px;
+  font-family: 30px;
+}
+
+.salesSitesAdmin form input {
+  border: 2px solid black;
+  border-radius: 5px;
+}
+
+.salesSitesAdmin form textarea {
+  border: 2px solid black;
+  border-radius: 5px;
+}
+
+.salesSitesAdmin button {
+  margin-top: 5px;
+  background-color: rgb(200, 194, 194);
+  border-color: transparent;
+  border-radius: 5px;
+  padding: 10px;
+  color: black;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.salesSitesAdmin button:hover {
+  font-weight: bold;
+  background-color: gray;
+  color: black;
+}
+
+
+.salesSitesItem {
+  border: 4px solid black;
+  border-radius: 5px;
+  margin: 5px;
+}
+
+
+
+
+.app .courses {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.app .courses h1 {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.coursesContent, .myCoursesList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  /* Dodano odstęp między elementami */
+  /* Pozwala zawijać elementy na kolejne linie */
+}
+
+.coursesContentItem, .myCoursesListItem {
+  width: calc(33.333% - 10px);
+  /* Skorygowana szerokość dla 3 elementów w rzędzie z uwzględnieniem gap */
+  box-sizing: border-box;
+  /* Zapobiega przekroczeniu szerokości przez padding/border */
+  padding: 10px;
+  /* Opcjonalne odstępy wewnątrz artykułów */
+  border: 1px solid rgb(102, 102, 214);
+  /* Obramowanie elementu */
+  border-radius: 5px;
+}
+
+.coursesContentItem img, .myCoursesListItem img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .coursesContentItem, .myCoursesListItem {
+    width: 100%;
+    /* Pełna szerokość na małych ekranach */
+  }
+}
+
+.coursesContentItem button, .myCoursesListItem button {
+  background-color: black;
+  color: white;
+  border-radius: 7px;
+  padding: 5px;
+  border-color: transparent;
+  margin-left: 5px;
+  cursor: pointer;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  font-size: 15px;
+}
+
+.coursesContentItem h1,
+.coursesContentItem h4,
+.coursesContentItem img, .myCoursesListItem h1, .myCoursesListItem h4, .myCoursesListItem img {
+  cursor: pointer;
+}
+
+.coursesContentItem h4, .myCoursesListItem h4 {
+  color: rgb(102, 102, 214);
+
+}
+
+
+.singleProductPresentation {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.topProductPresentation {
+  display: flex;
+  flex-direction: row;
+}
+
+.productPresentationImage {
+  flex-basis: 50%;
+}
+
+.productPresentationPrimaryData {
+  flex-basis: 50%;
+}
+
+.productPresentationImage {
+  background-color: white;
+}
+
+.productPresentationPrimaryData {
+  background-color: white;
+  text-align: center;
+  /* Wycentrowanie tekstu i inline-block elementów */
+}
+
+.productPresentationPrimaryData button {
+  width: 80%;
+  cursor: pointer;
+  margin: 0 auto;
+  /* ✅ Wycentrowanie poziome */
+  display: block;
+  background-color: rgb(102, 102, 214);
+  border: 1px solid transparent;
+  padding: 5px;
+  font-size: 24px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  color: white;
+}
+
+.productPresentationPrimaryData button:hover {
+  background-color: black;
+}
+
+.productPresentationPrimaryData h5 {
+  margin-bottom: 15px;
+}
+
+.productPresentationImage img {
+  width: 100%;
+  height: auto;
+}
+
+@media(max-width: 600px) {
+  .topProductPresentation {
+    flex-direction: column;
+  }
+}
+
+
+.middleProductPresentation {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.productPresentationSecondaryData {
+  flex-basis: 70%;
+  background-color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  padding: 5px;
+}
+
+.productPresentationCourseContentList {
+  flex-basis: 30%;
+  background-color: rgb(102, 102, 214);
+  color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+
+@media(max-width: 600px) {
+  .middleProductPresentation {
+    flex-direction: column;
+  }
+
+  .productPresentationSecondaryData, .productPresentationCourseContentList {
+    flex-basis: 100%;
+  }
+}
+
+
+.loggingPanel {
+  background-color: rgb(102, 102, 214);
+  color: black;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.loggingPanel form {
+  margin-left: 5px;
+}
+
+.loggingPanel form input {
+  display: block;
+}
+
+.loggingPanel form input {
+  border: 1px solid black;
+  border-radius: 5px;
+  color: black;
+  height: 25px;
+  line-height: 20px;
+  font-size: 20px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+
+.loggingPanel form button {
+  background-color: black;
+  color: white;
+  border-radius: 7px;
+  padding: 5px;
+  border-color: transparent;
+  cursor: pointer;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+.loggingPanel button:hover {
+  color: white;
+  background-color: rgb(54, 52, 52);
+}
+
+.loggingPanel h3 {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.loggingPanel h3 a {
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: white;
+  color: white;
+}
+
+.loggingPanel h3 {
+  display: block;
+  padding-bottom: 5px;
+}
+
+.logging p {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+
+
+.createNewPassword h1, .createNewPassword h6 {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.createNewPassword form label, .createNewPassword form input {
+  display: block;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.createNewPassword form input {
+  border: 1px solid black;
+  border-radius: 3px;
+  width: 99%;
+  height: 30px;
+  line-height: 30px;
+  font-size: 15px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+
+
+.createNewPassword form button {
+  background-color: black;
+  color: white;
+  border-color: transparent;
+  border-radius: 5px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 5px;
+  margin-left: 3px;
+}
+
+.createNewPassword form button:hover {
+  background-color: gray;
+  color: black;
+}
+
+@media(max-width: 600px) {
+
+
+  .createNewPassword form input {
+    width: 80%;
+  }
+}
+
+
+.myProfile h1, .myProfile {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+
+.basketPresentationField, .basketPresentationField h1, .basketPresentationField button {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.basketPresentationField button {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  border: 1px solid transparent;
+  font-size: 14px;
+  line-height: 14px;
+}
+
+button.buyNowButton {
+  height: 40px;
+  width: 160px;
+  padding: 0;
+  font-size: 24px;
+  cursor: pointer;
+  border-radius: 0px;
+  text-align: center;
+
+}
+
+.payment-summary {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  padding-right: 5px;
+  margin-top: 20px;
+}
+
+.buyNowButton {
+  padding: 5px 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.buyNowButton:hover {
+  background-color: rgb(102, 102, 214);
+}
+
+
+
+.signInOrSignUp {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.signInOrSignUp .box {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 30px;
+  width: 300px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: transform 0.2s;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.signInOrSignUp .box:hover {
+  transform: translateY(-5px);
+}
+
+.signInOrSignUp .box h2 {
+  margin-top: 0;
+}
+
+.signInOrSignUp .box p {
+  margin: 10px 0 20px;
+}
+
+.signInOrSignUp .box button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(102, 102, 214);
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  color: white;
+  cursor: pointer;
+}
+
+.signInOrSignUp .box button:hover {
+  background-color: rgb(102, 102, 214);
+  ;
+}
+
+@media (max-width: 640px) {
+  .signInOrSignUp {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .signInOrSignUp .box {
+    width: 90%;
+    max-width: 350px;
+  }
+}
+
+.logInToMakePayment, .logInToMakePayment h1 {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.fourhundredfour p {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.myOrdersPresentation h1, .myOrdersPresentation h2 {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.myOrdersPresentationItem {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  border: 1px solid rgb(102, 102, 214);
+  border-radius: 5px;
+  padding: 3px;
+  margin: 5px;
+}
+
+.myCoursesPresentation, .myCoursesPresentation h1 {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.courseViewPresentation, .courseViewPresentation h1 {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.courseViewPresentation, .courseViewPresentation h1 {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.courseViewPresentationWrapper {
+
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  /* bardzo ważne, żeby sticky działał w flex */
+  overflow: visible;
+  /* upewnij się, że nie ma overflow: hidden lub auto */
+}
+
+.courseViewPresentationCourseContent {
+  background-color: white;
+  flex-basis: 70%;
+}
+
+.courseViewPresentationCourseContent p {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.courseViewPresentationCourseContent p iframe {
+  margin: 0 auto;
+  display: block;
+}
+
+.courseViewPresentationCourseLinks {
+
+  flex-basis: 30%;
+  position: sticky;
+  top: 10px;
+  /* odległość od góry viewport */
+  align-self: flex-start;
+  /* ważne, żeby sticky działało poprawnie w flex */
+  background-color: rgb(102, 102, 214);
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  border-radius: 5px;
+  margin: 3px;
+  color: white;
+  padding: 5px;
+}
+
+
+.courseViewPresentationCourseLinks a {
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.courseViewPresentationCourseLinks a:hover {
+  color: black;
+}
+
+@media(max-width: 600px) {
+  .courseViewPresentationWrapper {
+    flex-direction: column;
+  }
+
+  .courseViewPresentationCourseContent p iframe {
+    width: 90%;
+    height: auto;
+  }
+
+  .courseViewPresentationCourseContent, .courseViewPresentationCourseLinks {
+    flex-basis: 100%;
+    width: 100%
+  }
+}
+
+.invoicesAdminWrapper {
+  background-color: black;
+  color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.invoicesAdminWrapper h1 {
+  color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.taxdatasPresentation {
+  margin: 5px;
+  background-color: white;
+  color: black;
+  border-radius: 5px;
+  border: 1px solid transparent;
+}
+
+.taxdatasPresentation h2 {
+  color: black;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+
+.editTaxDatasWrapper {
+  background-color: white;
+  color: black;
+}
+
+.editTaxDatasWrapper h3 {
+  color: black;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+h1.courseLabel {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  display: block;
+  background-color: rgb(102, 102, 214);
+  color: white;
+  font-size: 23px;
+  margin: 5px;
+  border-radius: 5px;
+
+}
+
+
+.invoicesAdminPresentationList {
+  background-color: black;
+  color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.invoicesAdminPresentationList h1 {
+  color: white;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.invoicesAdminPresentationList .singleInvoice {
+  background-color: white;
+  color: black;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  margin: 10px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+}
+
+
+.singleInvoiceView h1, .singleInvoiceForUserView {
+  color: black;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+.singleInvoiceForUserView {
+  border: 1px solid black;
+  margin: 10px;
+}
+
+.firstDataInvoice {
+  text-align: center;
+}
+
+.secondDataInvoice {
+  display: flex;
+}
+
+.sellerdata, .customerdata {
+  flex-basis: 50%;
+}
+
+
+.fifthDataInvoice {
+  display: flex;
+}
+
+.signseller, .signcustomer {
+  flex-basis: 50%;
+}
+
+
+@media print {
+  .print-button {
+    display: none;
+  }
+}
+
+
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.invoice-table th,
+.invoice-table td {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  vertical-align: top;
+}
+
+.invoice-table th {
+  background-color: #f0f0f0;
+  /* wyszarzenie */
+  text-align: left;
+  font-weight: bold;
+}
+
+
+.certContent {
+  width: 1024px;
+  height: 1536px;
+  text-align: center;
+  background-image: url('../images/certificateframe.png');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  border: 1px solid black;
+
+}
+
+.certContent .certHero {
+  margin-top: 200px;
+  font-size: 100px;
+}
+
+.certContent .success1 {
+  font-size: 45px;
+}
+
+.certContent .success2 {
+  margin-top: 30px;
+}
+
+.certContent .success3 {
+  margin-top: 45px;
+}
+
+.certContent .userofcert {
+  font-size: 70px;
+  margin-top: 30px;
+}
+
+.certContent .title {
+  font-size: 50px;
+  width: 700px;
+  margin: 50px auto 0 auto;
+  font-size: 50px;
+}
+
+
+.certContent .footercert {
+  display: flex;
+  flex-direction: row;
+}
+
+.footer1, .footer2 {
+  flex-basis: 50%;
+}
+
+.footer1 {
+  text-align: center;
+  font-size: 20px;
+  margin-left: 140px;
+}
+
+.footer2 {
+  text-align: center;
+  font-size: 20px;
+  margin-right: 140px;
+}
+
+.certContent .footercert {
+  margin-top: 100px;
+}
+
+.certContent .footerlogo {
+  margin-top: 30px;
+  font-size: 30px;
+}
+
+
+.invoicesReport h1 {
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  color: black;
+}
+
+
+p.warningToBuyNow {
+  color: red;
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+}
+
+
+.p24{
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  font-size: 12px;
+  border-radius: 5px;
+  background-color: gray;
+  width: 350px;
+  padding: 10px;
+  
+}
+.p24 a{
+  text-decoration: none;
+  color: white;
+  margin-left: 5px;
+  
+}
+.p24 a:hover{
+  text-decoration: underline;
+}
+.p24 h1{
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  font-size: 12px;
+}
+.p24 ul{
+  display: flex;
+  list-style: none;
+}
+
+@media (max-width: 600px) {
+  .blogExpert .blogExpertContent img {
+    width: 100%;
+    height: auto;
+  }
+
+  .p24 {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+
+h1.courseTitleHero{
+  font-family: 'Funnel Display', 'Verdana', sans-serif;
+  font-size: 27px;
+}
+
+h1.paymentWaiting{
+color: black;
+display: block;
+background-color: #FFFACD;
+font-family: 'Funnel Display';
+font-size: 20px;
+padding: 10px;
+border: 1px solid yellow;
+border-radius: 5px;
+}
+
+.greatSuccess{
+  color: black;
+display: block;
+background-color: #90EE90;
+font-family: 'Funnel Display';
+font-size: 20px;
+padding: 10px;
+border: 1px solid yellow;
+border-radius: 5px;
+}
+.greatSuccess a{
+  color: white;
+  text-decoration: underline;
+}
+

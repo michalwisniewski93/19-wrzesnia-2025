@@ -1,0 +1,32 @@
+.basket-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.basket-list-item {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.basket-list-item img {
+  width: 80px;
+  height: auto;
+  margin-right: 12px;
+}
+
+.basket-list-info {
+  flex: 1;
+}
+
+.basket-list-item button {
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 5px;
+  cursor: pointer;
+}
